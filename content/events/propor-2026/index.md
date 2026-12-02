@@ -6,4 +6,4 @@ tags:
 - nlp
 ---
 
-[PROPOR 2026](https://propor2026.ufba.br/) is the International Conference on Computational Processing of Portuguese. In this edition, held in Salvador, I will present a poster about my work done on [Math-PT](/projects/math-pt).
+[PROPOR 2026](https://propor2026.ufba.br/) is the International Conference on Computational Processing of Portuguese. In this edition, held in Salvador, I presented a poster about my work done on [Math-PT](/projects/math-pt).
